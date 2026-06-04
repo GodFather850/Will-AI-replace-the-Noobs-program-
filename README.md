@@ -37,3 +37,7 @@ Programmers will evolve — using AI to boost productivity, while focusing on hi
 ---
 
 📢 **Discussion welcome!** Open an issue or PR if you have thoughts.
+
+---
+
+![Banner](banner.png)
