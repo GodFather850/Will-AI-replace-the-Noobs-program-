@@ -31,12 +31,18 @@ Programmers will evolve — using AI to boost productivity, while focusing on hi
 *— A 17-year-old developer from Iran with limited internet but unlimited curiosity.*
 
 ### 🔗 Connect with Me
-- GitHub: [github.com/GodFather850](https://github.com/GodFather850)
+- GitHub: [github.com/GodFather850](https://github.com/CAgent47)
 - LinkedIn: ![LinkedIn](https://www.linkedin.com/in/mohammad-shaygan-2a96a8387?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 
 ---
 
 📢 **Discussion welcome!** Open an issue or PR if you have thoughts.
+
+---
+[#AI](https://github.com/topics/ai)
+[#Programer](https://github.com/topics/programer)
+[#Developers](https://github.com/topics/developers)
+[#CAgent_47](https://github.com/topics/CAgent47)
 
 ---
 
